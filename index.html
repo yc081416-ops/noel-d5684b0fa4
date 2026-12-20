@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex,nofollow,noarchive" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="format-detection" content="telephone=no,email=no,address=no" />
+    <meta name="theme-color" content="#02040c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yc081416-ops.github.io/noel-d5684b0fa4/" />
+    <meta property="og:image:width" content="600" />
+    <meta property="og:image:height" content="600" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <title>一整片星空，送给你 ✦</title>
+    <meta
+      name="description"
+      content="今晚，想和你在星光下，过一个只有我们的圣诞节。"
+    />
+    <meta property="og:title" content="一整片星空，送给你 ✦" />
+    <meta property="og:image" content="https://yc081416-ops.github.io/noel-d5684b0fa4/cover.jpg" />
+    <meta
+      property="og:description"
+      content="今晚，想和你在星光下，过一个只有我们的圣诞节。"
+    />
+    <link rel="icon" href="./icon.svg" />
+    <script src="./config.js"></script>
+    <style>
+      body {
+        background: #02040c;
+        color: #ffe6cb;
+        margin: 0;
+      }
+      #load {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        text-align: center;
+        background: radial-gradient(ellipse, #131c39, #02040c);
+        z-index: 10;
+        letter-spacing: 4px;
+        transition: opacity 0.65s;
+      }
+    </style>
+    <script type="module" crossorigin src="./assets/index-B1j5YE4M.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BXF_9LJ7.css">
+  </head>
+  <body>
+    <main id="world">
+      <div id="night"></div>
+      <canvas id="sky"></canvas><canvas id="gl"></canvas
+      ><canvas id="fx"></canvas>
+      <div id="invite">
+        <div id="orn">✦　 DECEMBER　25 　✦</div>
+        <div id="first"></div>
+        <div id="second"></div>
+      </div>
+      <div id="tease"></div>
+      <button id="open" aria-label="打开圣诞礼物"></button>
+      <button id="hint">轻触礼盒，点亮星空</button>
+      <div id="title">
+        <div id="happy"></div>
+        <div id="love"></div>
+      </div>
+      <div id="wish"></div>
+      <div id="help"></div>
+      <button id="music" aria-label="音乐">
+        <svg viewBox="0 0 32 32">
+          <path d="M13 22V9l12-3v14M13 12l12-3" />
+          <ellipse cx="9.5" cy="22.5" rx="3.6" ry="2.7" />
+          <ellipse cx="21.5" cy="20" rx="3.6" ry="2.7" />
+          <path id="mute" d="M5 5l22 22" />
+        </svg>
+      </button>
+      <button id="back"></button>
+      <button id="tour" aria-label="环绕圣诞树一周">360°</button>
+      <button id="mail" aria-label="读写给你的信">
+        <svg
+          viewBox="0 0 32 32"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.35"
+        >
+          <rect x="4" y="8" width="24" height="17" rx="2.5" />
+          <path d="M5 9l11 9 11-9M5 24l8-8m6 0 8 8" />
+        </svg>
+      </button>
+      <div id="veil"></div>
+      <button id="envelope">
+        <em aria-hidden="true"></em><i></i
+        ><b aria-hidden="true"
+          ><svg
+            viewBox="0 0 48 48"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.35"
+          >
+            <path
+              d="M24 37C20 34 7 25 9 17C10 10 20 10 24 18C28 10 38 10 39 17C41 25 28 34 24 37Z"
+            />
+            <path
+              d="M24 5L25 8L28 9L25 10L24 13L23 10L20 9L23 8Z"
+              fill="currentColor"
+              stroke="none"
+            /></svg></b
+        ><span>拆开这封写给你的信</span>
+      </button>
+      <section id="letter">
+        <button id="close" aria-label="收好信件">×</button>
+        <article tabindex="0">
+          <div class="letterhead" aria-hidden="true">✧　 CHRISTMAS EVE　 ✧</div>
+          <h1>My Dearest</h1>
+          <div class="filigree" aria-hidden="true">✦</div>
+          <div id="paper"></div>
+          <button id="finale">
+            <strong>♥</strong>抬头，还有一场烟花等你。
+          </button>
+        </article>
+      </section>
+      <div id="last"></div>
+    </main>
+    <div id="load">
+      ✧　❄　✧
+      <p>A Sky for You</p>
+      <small>0%</small>
+      <a id="retry" href="./" hidden style="color:#ffe6cb;font-size:16px;margin:22px auto;padding:12px;letter-spacing:2px">重新加载</a>
+    </div>
+    <script>
+      (function () {
+        var status = document.getElementById("load");
+        var retry = document.getElementById("retry");
+        function offerRetry() {
+          if (status.style.opacity !== "0") retry.hidden = false;
+        }
+        window.setTimeout(offerRetry, 16000);
+        window.addEventListener("error", function (ev) {
+          if (ev.target && ev.target.tagName === "SCRIPT") offerRetry();
+        }, true);
+      })();
+    </script>
+
+  </body>
+</html>
